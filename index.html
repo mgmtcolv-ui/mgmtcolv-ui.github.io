@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOC Self-Service Portal</title>
+  <style>
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Courier New', Courier, monospace;
+      background-color: #0b0f14;
+      color: #e6edf3;
+      text-align: center;
+      padding: 25px 15px;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background-color: #161b22;
+      padding: 35px 25px;
+      border-radius: 12px;
+      border: 1px solid #30363d;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.7);
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-bottom: 22px;
+      padding: 10px 18px;
+      background-color: #21262d;
+      color: #58a6ff;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 0.92rem;
+      transition: all 0.15s ease;
+    }
+
+    .back-btn:hover {
+      background-color: #30363d;
+      color: #ffffff;
+      border-color: #58a6ff;
+    }
+
+    .back-btn-bottom {
+      margin-top: 28px;
+      margin-bottom: 0;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: #da3633;
+      color: #ffffff;
+      font-weight: bold;
+      font-size: 0.85rem;
+      padding: 5px 12px;
+      border-radius: 20px;
+      margin-bottom: 14px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      color: #58a6ff;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .subtitle {
+      color: #8b949e;
+      font-size: 1rem;
+      margin-bottom: 24px;
+    }
+
+    .meme-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      justify-content: center;
+      margin: 24px 0;
+    }
+
+    .meme-card {
+      background: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      padding: 12px;
+      width: 310px;
+    }
+
+    .meme-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: contain;
+      background: #000000;
+      border-radius: 6px;
+    }
+
+    .meme-card p {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: #c9d1d9;
+    }
+
+    .box {
+      text-align: left;
+      background: #0d1117;
+      padding: 20px 25px;
+      border-radius: 10px;
+      margin: 24px 0;
+      border: 1px solid #30363d;
+    }
+
+    .box h2 {
+      color: #ffcc00;
+      font-size: 1.15rem;
+      margin-bottom: 12px;
+    }
+
+    .box li {
+      margin-left: 18px;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+
+    .interactive-box {
+      background: #0d1117;
+      padding: 24px 20px;
+      border-radius: 10px;
+      border: 1px dashed #ff7b72;
+      margin-top: 24px;
+    }
+
+    button {
+      padding: 12px 22px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background-color: #238636;
+      color: #ffffff;
+      margin-top: 12px;
+    }
+
+    button:hover {
+      background-color: #2ea043;
+    }
+
+    .output-msg {
+      margin-top: 16px;
+      font-weight: bold;
+      color: #3fb950;
+      min-height: 24px;
+    }
+
+    footer {
+      margin-top: 28px;
+      font-size: 0.82rem;
+      color: #8b949e;
+    }
+
+    .portal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin: 26px 0;
+      text-align: left;
+    }
+    .portal-card {
+      display: block;
+      background: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      padding: 18px;
+      text-decoration: none;
+      color: #e6edf3;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .portal-card:hover {
+      transform: translateY(-3px);
+      border-color: #58a6ff;
+    }
+    .portal-card h3 {
+      color: #58a6ff;
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+    }
+    .portal-card p {
+      font-size: 0.86rem;
+      color: #8b949e;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: center;
+      margin-top: 12px;
+    }
+    #pager-btn {
+      background-color: #da3633;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">🚨 NOC SELF-SERVICE DEFLECTION PORTAL</div>
+    <h1>Welcome To The NOC</h1>
+    <p class="subtitle">Pick your excuse below before opening a high-priority ticket.</p>
+
+    <div class="portal-grid">
+      <a class="portal-card" href="wifi-is-slow.html">
+        <h3>📶 Wi-Fi Is Super Slow</h3>
+        <p>Download more signal bars and stop sitting in concrete stairwells.</p>
+      </a>
+      <a class="portal-card" href="read-only-friday.html">
+        <h3>⛔ Read-Only Friday</h3>
+        <p>Step away from the terminal after 12:00 PM on Fridays.</p>
+      </a>
+      <a class="portal-card" href="did-you-plug-it-in.html">
+        <h3>🔌 Did You Plug It In?</h3>
+        <p>Mandatory Layer-1 power strip and Ethernet cable inspection.</p>
+      </a>
+      <a class="portal-card" href="not-the-firewall.html">
+        <h3>🛡️ It's Not The Firewall</h3>
+        <p>HTTP 500 is your application bug, not a firewall drop.</p>
+      </a>
+      <a class="portal-card" href="infosec-blocked-it.html">
+        <h3>🕵️ InfoSec Blocked It</h3>
+        <p>Blame silent Zscaler proxy updates and 42-page exception forms.</p>
+      </a>
+      <a class="portal-card" href="infosec-mfa-madness.html">
+        <h3>🔐 InfoSec MFA Madness</h3>
+        <p>28-character passwords and 45-second VPN session timeouts.</p>
+      </a>
+    </div>
+
+    <div class="interactive-box">
+      <h3>Need An Instant Ticket Closure Excuse?</h3>
+      <div class="btn-row">
+        <button onclick="spinWheel()">🎡 Spin The Wheel of Blame</button>
+        <button id="pager-btn">🚨 Page On-Call Engineer</button>
+      </div>
+      <div class="output-msg" id="wheel-msg"></div>
+    </div>
+
+    <footer>NOC Layer 8 Defense System • Ping 127.0.0.1 if you need someone who cares</footer>
+  </div>
+
+  <script>
+    const excuses = [
+      "🎯 Verdict: It's DNS. It is always DNS.",
+      "🎯 Verdict: InfoSec pushed a silent proxy rule 5 minutes ago.",
+      "🎯 Verdict: Someone kicked their power strip under their desk.",
+      "🎯 Verdict: App team pushed broken code and blamed the firewall.",
+      "🎯 Verdict: User closed their laptop lid instead of clicking Restart.",
+      "🎯 Verdict: Solar flares or BGP flapping. Try again Monday."
+    ];
+    let wIdx = 0;
+    function spinWheel() {
+      const msg = document.getElementById('wheel-msg');
+      msg.style.color = '#ffcc00';
+      msg.textContent = excuses[wIdx % excuses.length];
+      wIdx++;
+    }
+
+    const pagerBtn = document.getElementById('pager-btn');
+    let dodge = 0;
+    function dodgePager() {
+      dodge++;
+      pagerBtn.style.position = 'fixed';
+      pagerBtn.style.zIndex = '9999';
+      pagerBtn.style.transition = 'all 0.08s ease-out';
+      const maxX = window.innerWidth - pagerBtn.offsetWidth - 30;
+      const maxY = window.innerHeight - pagerBtn.offsetHeight - 30;
+      pagerBtn.style.left = Math.max(15, Math.floor(Math.random() * maxX)) + 'px';
+      pagerBtn.style.top = Math.max(15, Math.floor(Math.random() * maxY)) + 'px';
+      pagerBtn.textContent = `🚨 Nice Try! (${dodge})`;
+    }
+    pagerBtn.addEventListener('mouseover', dodgePager);
+    pagerBtn.addEventListener('touchstart', (e) => {
+      e.preventDefault();
+      dodgePager();
+    });
+  </script>
+</body>
+</html>

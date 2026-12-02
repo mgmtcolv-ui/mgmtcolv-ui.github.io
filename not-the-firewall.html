@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>It's Not The Firewall™ — NOC Portal</title>
+  <style>
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Courier New', Courier, monospace;
+      background-color: #0b0f14;
+      color: #e6edf3;
+      text-align: center;
+      padding: 25px 15px;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background-color: #161b22;
+      padding: 35px 25px;
+      border-radius: 12px;
+      border: 1px solid #30363d;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.7);
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-bottom: 22px;
+      padding: 10px 18px;
+      background-color: #21262d;
+      color: #58a6ff;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 0.92rem;
+      transition: all 0.15s ease;
+    }
+
+    .back-btn:hover {
+      background-color: #30363d;
+      color: #ffffff;
+      border-color: #58a6ff;
+    }
+
+    .back-btn-bottom {
+      margin-top: 28px;
+      margin-bottom: 0;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: #da3633;
+      color: #ffffff;
+      font-weight: bold;
+      font-size: 0.85rem;
+      padding: 5px 12px;
+      border-radius: 20px;
+      margin-bottom: 14px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      color: #58a6ff;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .subtitle {
+      color: #8b949e;
+      font-size: 1rem;
+      margin-bottom: 24px;
+    }
+
+    .meme-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      justify-content: center;
+      margin: 24px 0;
+    }
+
+    .meme-card {
+      background: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      padding: 12px;
+      width: 310px;
+    }
+
+    .meme-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: contain;
+      background: #000000;
+      border-radius: 6px;
+    }
+
+    .meme-card p {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: #c9d1d9;
+    }
+
+    .box {
+      text-align: left;
+      background: #0d1117;
+      padding: 20px 25px;
+      border-radius: 10px;
+      margin: 24px 0;
+      border: 1px solid #30363d;
+    }
+
+    .box h2 {
+      color: #ffcc00;
+      font-size: 1.15rem;
+      margin-bottom: 12px;
+    }
+
+    .box li {
+      margin-left: 18px;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+
+    .interactive-box {
+      background: #0d1117;
+      padding: 24px 20px;
+      border-radius: 10px;
+      border: 1px dashed #ff7b72;
+      margin-top: 24px;
+    }
+
+    button {
+      padding: 12px 22px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background-color: #238636;
+      color: #ffffff;
+      margin-top: 12px;
+    }
+
+    button:hover {
+      background-color: #2ea043;
+    }
+
+    .output-msg {
+      margin-top: 16px;
+      font-weight: bold;
+      color: #3fb950;
+      min-height: 24px;
+    }
+
+    footer {
+      margin-top: 28px;
+      font-size: 0.82rem;
+      color: #8b949e;
+    }
+
+    .quote {
+      font-size: 1.05rem;
+      color: #c9d1d9;
+      background: #0d1117;
+      padding: 15px;
+      border-radius: 8px;
+      border-left: 4px solid #58a6ff;
+      margin-bottom: 24px;
+      font-style: italic;
+    }
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+      align-items: center;
+      min-height: 55px;
+    }
+    #blame-btn {
+      background-color: #da3633;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a class="back-btn" href="index.html">← Go Back to Portal</a>
+    <br />
+    <div class="badge" style="background-color:#238636;">● FIREWALL STATUS: INNOCENT</div>
+    <h1 style="color:#ff7b72;">It's Not The Firewall.</h1>
+    <p class="subtitle">// Courtesy of Tired Network Engineers Everywhere</p>
+
+    <div class="quote">
+      "We didn't change anything, it just stopped working!"<br />
+      — Every App Team, 3 minutes after pushing broken code to Prod
+    </div>
+
+    <div class="meme-row">
+      <div class="meme-card">
+        <img src="https://api.memegen.link/images/drake/checking_our_own_logs/blaming_the_firewall.png" alt="Drake blaming firewall" />
+        <p>App teams 0.2 seconds after their deploy fails.</p>
+      </div>
+      <div class="meme-card">
+        <img src="https://api.memegen.link/images/change-my-mind/firewalls_dont_cause_nullpointerexceptions.png" alt="Change my mind firewall" />
+        <p>Packets arrived safely. Your code just tripped over itself.</p>
+      </div>
+    </div>
+
+    <div class="box">
+      <h2>// 3 Quick Facts Before You Page Us:</h2>
+      <ul>
+        <li><strong>HTTP 500 = Your Bug:</strong> The firewall literally let your traffic through so your app could crash on its own.</li>
+        <li><strong>"It works on my laptop":</strong> Great. Let's plug your laptop into the data center and go home.</li>
+        <li><strong>Your SSL Cert Expired:</strong> No, the firewall did not sneak into your server at midnight and expire it.</li>
+      </ul>
+    </div>
+
+    <div class="interactive-box">
+      <h3>What would you like to do next?</h3>
+      <div class="btn-group">
+        <button onclick="admitFault()">✅ Check Our Own App Logs</button>
+        <button id="blame-btn">🔥 Blame The Firewall Anyway</button>
+      </div>
+      <div class="output-msg" id="verdict"></div>
+    </div>
+
+    <a class="back-btn back-btn-bottom" href="index.html">← Go Back to Portal</a>
+    <footer>NOC Firewall Defense • SYN-ACK went through, bro</footer>
+  </div>
+
+  <script>
+    function admitFault() {
+      const verdict = document.getElementById('verdict');
+      verdict.style.color = '#3fb950';
+      verdict.textContent = "🎉 Miracle! You found a typo in your config file. Ticket closed!";
+    }
+
+    const blameBtn = document.getElementById('blame-btn');
+    let count = 0;
+    const excuses = [
+      "SYN-ACK went through!",
+      "It's HTTP 500, bro!",
+      "Check your own logs!",
+      "Your cert expired!",
+      "Not a firewall drop!",
+      "Ask the Dev team!"
+    ];
+
+    function runAway() {
+      count++;
+      blameBtn.style.position = 'fixed';
+      blameBtn.style.zIndex = '9999';
+      blameBtn.style.transition = 'all 0.08s ease-out';
+
+      const maxX = window.innerWidth - blameBtn.offsetWidth - 30;
+      const maxY = window.innerHeight - blameBtn.offsetHeight - 30;
+      const randX = Math.max(15, Math.floor(Math.random() * maxX));
+      const randY = Math.max(15, Math.floor(Math.random() * maxY));
+      const rot = Math.floor(Math.random() * 40) - 20;
+
+      blameBtn.style.left = `${randX}px`;
+      blameBtn.style.top = `${randY}px`;
+      blameBtn.style.transform = `rotate(${rot}deg)`;
+      blameBtn.textContent = `🛡️ ${excuses[count % excuses.length]} (${count})`;
+    }
+
+    blameBtn.addEventListener('mouseover', runAway);
+    blameBtn.addEventListener('touchstart', (e) => {
+      e.preventDefault();
+      runAway();
+    });
+  </script>
+</body>
+</html>

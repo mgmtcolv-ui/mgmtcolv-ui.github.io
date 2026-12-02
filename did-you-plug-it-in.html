@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Did You Plug It In? — NOC Portal</title>
+  <style>
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Courier New', Courier, monospace;
+      background-color: #0b0f14;
+      color: #e6edf3;
+      text-align: center;
+      padding: 25px 15px;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background-color: #161b22;
+      padding: 35px 25px;
+      border-radius: 12px;
+      border: 1px solid #30363d;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.7);
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-bottom: 22px;
+      padding: 10px 18px;
+      background-color: #21262d;
+      color: #58a6ff;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 0.92rem;
+      transition: all 0.15s ease;
+    }
+
+    .back-btn:hover {
+      background-color: #30363d;
+      color: #ffffff;
+      border-color: #58a6ff;
+    }
+
+    .back-btn-bottom {
+      margin-top: 28px;
+      margin-bottom: 0;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: #da3633;
+      color: #ffffff;
+      font-weight: bold;
+      font-size: 0.85rem;
+      padding: 5px 12px;
+      border-radius: 20px;
+      margin-bottom: 14px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      color: #58a6ff;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .subtitle {
+      color: #8b949e;
+      font-size: 1rem;
+      margin-bottom: 24px;
+    }
+
+    .meme-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      justify-content: center;
+      margin: 24px 0;
+    }
+
+    .meme-card {
+      background: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      padding: 12px;
+      width: 310px;
+    }
+
+    .meme-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: contain;
+      background: #000000;
+      border-radius: 6px;
+    }
+
+    .meme-card p {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: #c9d1d9;
+    }
+
+    .box {
+      text-align: left;
+      background: #0d1117;
+      padding: 20px 25px;
+      border-radius: 10px;
+      margin: 24px 0;
+      border: 1px solid #30363d;
+    }
+
+    .box h2 {
+      color: #ffcc00;
+      font-size: 1.15rem;
+      margin-bottom: 12px;
+    }
+
+    .box li {
+      margin-left: 18px;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+
+    .interactive-box {
+      background: #0d1117;
+      padding: 24px 20px;
+      border-radius: 10px;
+      border: 1px dashed #ff7b72;
+      margin-top: 24px;
+    }
+
+    button {
+      padding: 12px 22px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background-color: #238636;
+      color: #ffffff;
+      margin-top: 12px;
+    }
+
+    button:hover {
+      background-color: #2ea043;
+    }
+
+    .output-msg {
+      margin-top: 16px;
+      font-weight: bold;
+      color: #3fb950;
+      min-height: 24px;
+    }
+
+    footer {
+      margin-top: 28px;
+      font-size: 0.82rem;
+      color: #8b949e;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid #21262d;
+      font-size: 0.96rem;
+    }
+    .check-item input {
+      width: 20px;
+      height: 20px;
+      accent-color: #3fb950;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a class="back-btn" href="index.html">← Go Back to Portal</a>
+    <br />
+    <div class="badge" style="background-color:#238636;">🔌 LAYER 1 INSPECTION</div>
+    <h1>Did You Actually Plug It In?</h1>
+    <p class="subtitle">90% of "network outages" are just a loose power strip under somebody's desk.</p>
+
+    <div class="meme-row">
+      <div class="meme-card">
+        <img src="https://api.memegen.link/images/fry/not_sure_if_network_down/or_kicked_power_strip_again.png" alt="Fry kicked power strip" />
+        <p>Every time someone stretches their legs under their cubicle desk.</p>
+      </div>
+      <div class="meme-card">
+        <img src="https://api.memegen.link/images/rollsafe/cant_have_packet_loss/if_the_ethernet_cable_is_unplugged.png" alt="Roll safe unplugged cable" />
+        <p>"The port lights are off. Is the core switch dead?"</p>
+      </div>
+    </div>
+
+    <div class="box">
+      <h2>// Mandatory Physical Check (Check All 4):</h2>
+      <label class="check-item"><input type="checkbox" class="l1-chk" /> I looked under my desk and the power strip switch is actually ON.</label>
+      <label class="check-item"><input type="checkbox" class="l1-chk" /> My Ethernet cable made a real "CLICK" sound when I plugged it in.</label>
+      <label class="check-item"><input type="checkbox" class="l1-chk" /> I plugged the cable into the wall jack, NOT into another port on my own dock.</label>
+      <label class="check-item" style="border-bottom:none;"><input type="checkbox" class="l1-chk" /> I clicked Start → Restart (turning the monitor off and on does NOT count).</label>
+    </div>
+
+    <div class="interactive-box">
+      <h3>Completed All 4 Steps?</h3>
+      <button onclick="verifyLayer1()">✅ Verify My Desk Setup</button>
+      <div class="output-msg" id="l1-msg"></div>
+    </div>
+
+    <a class="back-btn back-btn-bottom" href="index.html">← Go Back to Portal</a>
+    <footer>NOC Layer 1 Division • Check the cables before paging us</footer>
+  </div>
+
+  <script>
+    function verifyLayer1() {
+      const boxes = document.querySelectorAll('.l1-chk');
+      const msg = document.getElementById('l1-msg');
+      const allChecked = Array.from(boxes).every(b => b.checked);
+      if (!allChecked) {
+        msg.style.color = '#ff7b72';
+        msg.textContent = '❌ Stop lying and check all 4 boxes first!';
+      } else {
+        msg.style.color = '#3fb950';
+        msg.textContent = '🎉 Congrats! You just fixed your own ticket. Have a great day!';
+      }
+    }
+  </script>
+</body>
+</html>
