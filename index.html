@@ -1,5 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
+  <style>
+  #noc-dir-nav {
+    background-color: #111;
+    border-bottom: 2px solid #ff3b3b;
+    padding: 10px 20px;
+    font-family: monospace;
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  #noc-dir-nav span {
+    color: #888;
+    font-weight: bold;
+  }
+  #noc-dir-nav a {
+    color: #00ff66;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  #noc-dir-nav a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+  #noc-dir-nav a.active-page {
+    color: #ff3b3b;
+    border-bottom: 2px solid #ff3b3b;
+  }
+</style>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
